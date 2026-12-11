@@ -12,6 +12,11 @@ ExecStart=/opt/zextras/common/bin/carbonio-storages
 Environment="STORAGES_PORT=10000"
 Environment="STORAGES_BIND_ADDRESS=127.78.0.3"
 Environment="STORAGES_CONF_PATH=/etc/carbonio/storages/config.json"
+# The pkg runtime extracts compressed snapshot files and native addons to
+# $PKG_NATIVE_CACHE_PATH/pkg (default ~/.cache/pkg). The service user's home,
+# /opt/zextras, is not writable: use a systemd-managed cache dir instead.
+Environment="PKG_NATIVE_CACHE_PATH=/var/cache/carbonio-storages"
+CacheDirectory=carbonio-storages
 User=carbonio-storages
 Group=zextras
 Restart=on-failure
