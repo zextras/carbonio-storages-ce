@@ -59,7 +59,7 @@ importers:
         specifier: ^4.0.7
         version: 4.0.7
       light-my-request:
-        specifier: ^6.8.1
+        specifier: ^6.8.4
         version: 6.8.4
       rimraf:
         specifier: ^6.1.4
