@@ -44,7 +44,7 @@ importers:
         specifier: ^0.34.52
         version: 0.34.52
       '@types/node':
-        specifier: ^22.20.7
+        specifier: ^22.20.8
         version: 22.20.8
       '@vitest/coverage-v8':
         specifier: ^4.1.12
