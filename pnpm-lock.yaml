@@ -56,7 +56,7 @@ importers:
         specifier: ^10.16.0
         version: 10.17.0
       form-data:
-        specifier: ^4.0.6
+        specifier: ^4.0.7
         version: 4.0.7
       light-my-request:
         specifier: ^6.8.1
