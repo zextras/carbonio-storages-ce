@@ -1,3 +1,9 @@
+## [1.1.4](https://github.com/zextras/carbonio-storages-ce/compare/v1.1.3...v1.1.4) (2026-12-17)
+
+### Bug Fixes
+
+* [CO-4999] point the pkg cache to a writable dir ([4572477](https://github.com/zextras/carbonio-storages-ce/commit/45724777f96d9c0d4e5e5924fdfd09a9d8dee6dd))
+
 ## [1.1.3](https://github.com/zextras/carbonio-storages-ce/compare/v1.1.2...v1.1.3) (2026-11-17)
 
 ### Bug Fixes
