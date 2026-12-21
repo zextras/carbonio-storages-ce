@@ -1,3 +1,10 @@
+## [1.1.5](https://github.com/zextras/carbonio-storages-ce/compare/v1.1.4...v1.1.5) (2026-12-21)
+
+### Bug Fixes
+
+* [CO-5081] create log and store dirs from the systemd unit ([62c4655](https://github.com/zextras/carbonio-storages-ce/commit/62c4655c0ca7601a22ced5bc66788297544088bc))
+* [CO-5081] install systemd units with mode 0644 ([8bf9de0](https://github.com/zextras/carbonio-storages-ce/commit/8bf9de06377f5613dbeb84583abc42dba09f464f))
+
 ## [1.1.4](https://github.com/zextras/carbonio-storages-ce/compare/v1.1.3...v1.1.4) (2026-12-17)
 
 ### Bug Fixes
