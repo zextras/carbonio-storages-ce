@@ -49,9 +49,9 @@ build() {
 package() {
   install -Dm755 "${srcdir}/carbonio-storages.sh" \
     "${pkgdir}/usr/bin/carbonio-storages"
-  install -Dm755 "${srcdir}/carbonio-storages.service" \
+  install -Dm644 "${srcdir}/carbonio-storages.service" \
     "${pkgdir}"/usr/lib/systemd/system/carbonio-storages.service
-  install -Dm755 "${srcdir}/carbonio-storages-sidecar.service" \
+  install -Dm644 "${srcdir}/carbonio-storages-sidecar.service" \
     "${pkgdir}"/usr/lib/systemd/system/carbonio-storages-sidecar.service
   install -Dm755 carbonio-storages \
     "${pkgdir}/opt/zextras/common/bin/carbonio-storages"
