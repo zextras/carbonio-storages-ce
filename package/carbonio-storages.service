@@ -17,6 +17,10 @@ Environment="STORAGES_CONF_PATH=/etc/carbonio/storages/config.json"
 # /opt/zextras, is not writable: use a systemd-managed cache dir instead.
 Environment="PKG_NATIVE_CACHE_PATH=/var/cache/carbonio-storages"
 CacheDirectory=carbonio-storages
+# Log and store dirs must exist before the pending setup runs: carbonio-bootstrap
+# starts every enabled unit first. Paths match the defaults in config.json.
+LogsDirectory=carbonio/storages
+ExecStartPre=+/usr/bin/install -d -o carbonio-storages -g zextras -m 0755 /opt/zextras/carbonio-storages
 User=carbonio-storages
 Group=zextras
 Restart=on-failure
